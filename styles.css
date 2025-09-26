@@ -1,0 +1,46 @@
+h1 {
+    color: blue;
+}
+
+p {
+    color: brown;
+}
+
+button {
+    background-color: green;
+    color: white;
+}
+
+/* Task 2: Class Selectors */
+.head1 {
+    color: purple;
+}
+
+.head2 {
+    color: teal;
+}
+
+.head3 {
+    color: orange;
+}
+
+/* Task 3: ID Selectors */
+#item1 {
+    color: red;
+}
+
+#item2 {
+    color: green;
+}
+
+#item3 {
+    color: blue;
+}
+
+#item4 {
+    color: brown;
+}
+
+#item5 {
+    color: violet;
+}
